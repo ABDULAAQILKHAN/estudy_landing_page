@@ -12,6 +12,7 @@ const App = () => {
   return (
     <Router>
       <div>
+        
         <Navbar />
 
         <main>
@@ -22,10 +23,14 @@ const App = () => {
           <div id="about">
             <About />
           </div>
-
+{
+  /**
+   * 
           <div id="courses">
             <Courses />
           </div>
+  */
+}
 
           <div id="reviews">
             <Reviews />
